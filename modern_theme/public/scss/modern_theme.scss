@@ -1,0 +1,64 @@
+
+:root {
+  --primary: #2563eb;
+  --secondary: #7c3aed;
+  --accent: #ec4899;
+}
+
+/* Split Login Layout */
+.modern-login-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+.login-left {
+  flex: 1;
+  background: linear-gradient(-45deg, #2563eb, #7c3aed, #ec4899, #06b6d4);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding: 40px;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.login-right {
+  flex: 1;
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 400px;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  background: white;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  border: none;
+  border-radius: 12px;
+}
+
+/* Dark Portal */
+body.portal-page {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.portal-page .card {
+  background: #1e293b;
+  border-radius: 18px;
+  color: #e2e8f0;
+}
